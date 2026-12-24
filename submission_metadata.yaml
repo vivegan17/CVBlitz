@@ -1,0 +1,57 @@
+team_name: "Team One"
+
+primary_contact:
+  name: "Krisanth"
+  email: "krisanthkris@gmail.com"
+  phone: "+91-9751903129"
+
+team_members:
+  - name: "Krisanth M"
+    email: "krisanthkris@gmail.com"
+    role: "Data Engineer"
+  - name: "Darshan U"
+    email: "darshanuthayakumar@gmail.com"
+    role: "Backend Engineer"
+  - name: "Lochan Pradeep K"
+    email: "shreekannan293@gmail.com"
+    role: "Frontend Engineer"
+ 
+github_repo: "https://github.com/Krisanth-21/CVBlitz"
+sandbox_link: "https://github.com/Krisanth-21/CVBlitz"
+reproduce_command: "python rank.py --candidates candidates.jsonl --out submission.csv"
+
+compute:
+  platform: "Local Windows Box"
+  cpu_cores: 10
+  ram_gb: 16
+  python_version: "3.11.9"
+  os: "Windows 11 Home Single Language"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+ai_tools_used:
+  - "Claude"
+  - "Gemini"
+  - "ChatGPT"
+  - "Antigravity"
+
+
+ai_usage_summary: |
+  Used Claude for architecture, code structure review, and designing the optimized CPU-based pipeline.
+  Used Antigravity for refactoring and code alignment. No candidate data was sent to hosted APIs during execution.
+
+methodology_summary: |
+  Highly optimized CPU-only ranking engine executing in ~30 seconds for 100k candidates.
+  Applies strict chronological checks and technological timeline thresholds (e.g. PyTorch release age)
+  to filter out simulated fraud (honeypot candidates) before candidate scoring. Candidate scoring is computed via a 
+  weighted model balancing technical alignment, role seniority level, behavioral signals (recruiter response and Git activity), 
+  career velocity (promotions and title seniority), and location relevance. Deterministic tie-breaker is applied using candidate ID.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
